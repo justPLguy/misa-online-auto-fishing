@@ -10,7 +10,7 @@ Stand by the water, press **F6**, and MisaAutoFishing casts the rod, waits for a
 
 - Simple window with a big ON / OFF panel (green / red) and a start/stop button
 - **F6** toggles auto fishing — works from inside the game
-- 11 languages, same as the game: Deutsch, English, Español, Français, 한국어, Polski, Português, Română, русский, Türkçe, 繁體中文 — chosen at startup and switchable any time from the dropdown
+- 11 languages, same as the game: Deutsch, English, Español, Français, 한국어, Polski, Português, Română, русский, Türkçe, 繁體中文 — chosen on the first start, remembered, and switchable any time from the dropdown
 - "Always on top" option for windowed mode
 - Presses keys **only when the game window is active** — click anywhere else and it pauses by itself
 - Screen-reading only: it does not read game memory and does not modify any game files
@@ -19,7 +19,7 @@ Stand by the water, press **F6**, and MisaAutoFishing casts the rod, waits for a
 
 1. Download `MisaAutoFishing.exe` from [Releases](../../releases).
 2. Start Misa Online (windowed or borderless window recommended) and stand by the water.
-3. Run `MisaAutoFishing.exe` and pick your language. It asks for administrator rights — this is needed so the key presses reach the game.
+3. Run `MisaAutoFishing.exe` and pick your language on the first start — it is remembered for next time (you can switch it any time from the dropdown). It asks for administrator rights — this is needed so the key presses reach the game.
 4. Press **TURN ON** (or **F6**) and click into the game window.
 
 > ⚠️ **Profession energy:** keep an eye on your profession energy in the profession menu (**K** by default). At 0 energy your character can't fish.
@@ -72,7 +72,7 @@ Es arbeitet nur mit dem Bildschirminhalt: Es liest keinen Spielspeicher und ver�
 
 #### BENUTZUNG
 1. Starte Misa Online (am besten im Fenster- oder randlosen Fenstermodus) und stell dich ans Wasser.
-2. Starte `MisaAutoFishing.exe` und wähle deine Sprache. Das Programm fragt nach Administratorrechten - diese sind nötig, damit die Tastendrücke im Spiel ankommen.
+2. Starte `MisaAutoFishing.exe`. Beim ersten Start wählst du deine Sprache - das Programm merkt sie sich (ändern kannst du sie jederzeit über die Auswahlliste oben rechts). Das Programm fragt nach Administratorrechten - diese sind nötig, damit die Tastendrücke im Spiel ankommen.
 3. Klicke auf EINSCHALTEN (oder drücke F6) und klicke danach ins Spielfenster.
 4. Zum Stoppen: F6 oder die Schaltfläche AUSSCHALTEN. Schließen des Fensters beendet das Programm.
 
@@ -109,7 +109,7 @@ Funciona solo leyendo la pantalla: no lee la memoria del juego ni modifica ning�
 
 #### CÓMO USARLO
 1. Inicia Misa Online (mejor en modo ventana o ventana sin bordes) y colócate junto al agua.
-2. Ejecuta `MisaAutoFishing.exe` y elige tu idioma. Pedirá permisos de administrador; son necesarios para que las pulsaciones lleguen al juego.
+2. Ejecuta `MisaAutoFishing.exe`. La primera vez elige tu idioma: el programa lo recuerda (puedes cambiarlo cuando quieras en la lista desplegable de arriba a la derecha). Pedirá permisos de administrador; son necesarios para que las pulsaciones lleguen al juego.
 3. Haz clic en ACTIVAR (o pulsa F6) y después haz clic en la ventana del juego.
 4. Para detenerlo: F6 o el botón DESACTIVAR. Al cerrar la ventana se cierra el programa.
 
@@ -146,7 +146,7 @@ Il fonctionne uniquement en lisant l'écran : il ne lit pas la mémoire du jeu e
 
 #### UTILISATION
 1. Lance Misa Online (de préférence en mode fenêtré ou fenêtré sans bordure) et place-toi au bord de l'eau.
-2. Lance `MisaAutoFishing.exe` et choisis ta langue. Le programme demande les droits administrateur : ils sont nécessaires pour que les touches arrivent au jeu.
+2. Lance `MisaAutoFishing.exe`. Au premier démarrage, choisis ta langue : le programme la retient (tu peux la changer à tout moment dans la liste déroulante en haut à droite). Le programme demande les droits administrateur : ils sont nécessaires pour que les touches arrivent au jeu.
 3. Clique sur ACTIVER (ou appuie sur F6), puis clique dans la fenêtre du jeu.
 4. Pour arrêter : F6 ou le bouton DÉSACTIVER. Fermer la fenêtre quitte le programme.
 
@@ -183,7 +183,7 @@ Outil créé par un fan, sans lien avec les développeurs de Misa Online. Automa
 
 #### 사용 방법
 1. Misa Online을 실행하고(창 모드 또는 테두리 없는 창 모드 권장) 캐릭터를 물가에 세웁니다.
-2. `MisaAutoFishing.exe`를 실행하고 언어를 선택합니다. 관리자 권한을 요청하는데, 키 입력이 게임에 전달되려면 필요합니다.
+2. `MisaAutoFishing.exe`를 실행합니다. 처음 실행할 때 언어를 선택하면 프로그램이 기억합니다(오른쪽 위 드롭다운에서 언제든지 바꿀 수 있습니다). 관리자 권한을 요청하는데, 키 입력이 게임에 전달되려면 필요합니다.
 3. 켜기 버튼을 클릭하거나 F6을 누른 다음 게임 창을 클릭합니다.
 4. 멈추려면 F6 또는 끄기 버튼을 누르세요. 창을 닫으면 프로그램이 종료됩니다.
 
@@ -220,7 +220,7 @@ Działa wyłącznie na podstawie obrazu z ekranu: nie czyta pamięci gry i nie z
 
 #### JAK UŻYWAĆ
 1. Uruchom Misa Online (najlepiej w oknie lub w oknie bez ramek) i stań postacią nad wodą.
-2. Uruchom `MisaAutoFishing.exe` i wybierz język. Program poprosi o uprawnienia administratora - są potrzebne, żeby wciśnięcia klawisza docierały do gry.
+2. Uruchom `MisaAutoFishing.exe`. Przy pierwszym uruchomieniu wybierz język - program go zapamięta (zmienisz go w każdej chwili na liście w prawym górnym rogu). Program poprosi o uprawnienia administratora - są potrzebne, żeby wciśnięcia klawisza docierały do gry.
 3. Kliknij WŁĄCZ (albo wciśnij F6), a potem kliknij w okno gry.
 4. Aby wyłączyć: F6 albo przycisk WYŁĄCZ. Zamknięcie okna kończy program.
 
@@ -257,7 +257,7 @@ Funciona apenas lendo a tela: não lê a memória do jogo e não altera nenhum a
 
 #### COMO USAR
 1. Abra o Misa Online (de preferência em modo janela ou janela sem bordas) e fique perto da água.
-2. Execute o `MisaAutoFishing.exe` e escolha o idioma. O programa pede permissão de administrador - ela é necessária para que as teclas cheguem ao jogo.
+2. Execute o `MisaAutoFishing.exe`. Na primeira vez, escolha o idioma - o programa se lembra dele (você pode trocá-lo a qualquer momento na lista suspensa no canto superior direito). O programa pede permissão de administrador - ela é necessária para que as teclas cheguem ao jogo.
 3. Clique em LIGAR (ou pressione F6) e depois clique na janela do jogo.
 4. Para parar: F6 ou o botão DESLIGAR. Fechar a janela encerra o programa.
 
@@ -294,7 +294,7 @@ Funcționează doar citind ecranul: nu citește memoria jocului și nu modifică
 
 #### CUM SE FOLOSEȘTE
 1. Pornește Misa Online (de preferat în fereastră sau fereastră fără margini) și stai lângă apă.
-2. Pornește `MisaAutoFishing.exe` și alege limba. Programul cere drepturi de administrator - sunt necesare ca apăsările de taste să ajungă în joc.
+2. Pornește `MisaAutoFishing.exe`. La prima pornire alege limba - programul o reține (o poți schimba oricând din lista derulantă din dreapta sus). Programul cere drepturi de administrator - sunt necesare ca apăsările de taste să ajungă în joc.
 3. Apasă butonul PORNEȘTE (sau F6), apoi dă clic în fereastra jocului.
 4. Pentru oprire: F6 sau butonul OPREȘTE. Închiderea ferestrei închide programul.
 
@@ -331,7 +331,7 @@ Unealtă făcută de un fan, fără legătură cu dezvoltatorii Misa Online. Aut
 
 #### КАК ПОЛЬЗОВАТЬСЯ
 1. Запустите Misa Online (лучше в оконном режиме или окне без рамки) и встаньте у воды.
-2. Запустите `MisaAutoFishing.exe` и выберите язык. Программа запросит права администратора - они нужны, чтобы нажатия клавиш доходили до игры.
+2. Запустите `MisaAutoFishing.exe`. При первом запуске выберите язык - программа его запомнит (сменить можно в любой момент в списке в правом верхнем углу). Программа запросит права администратора - они нужны, чтобы нажатия клавиш доходили до игры.
 3. Нажмите кнопку ВКЛЮЧИТЬ (или F6), затем кликните по окну игры.
 4. Чтобы остановить: F6 или кнопка ВЫКЛЮЧИТЬ. Закрытие окна завершает программу.
 
@@ -368,7 +368,7 @@ Yalnızca ekranı okuyarak çalışır: oyun belleğini okumaz ve hiçbir oyun d
 
 #### NASIL KULLANILIR
 1. Misa Online'ı başlat (pencere veya kenarlıksız pencere modu önerilir) ve suyun kenarında dur.
-2. `MisaAutoFishing.exe`'yi çalıştır ve dilini seç. Program yönetici izni ister - tuş basışlarının oyuna ulaşması için bu gereklidir.
+2. `MisaAutoFishing.exe`'yi çalıştır. İlk açılışta dilini seç - program bunu hatırlar (sağ üstteki açılır listeden istediğin zaman değiştirebilirsin). Program yönetici izni ister - tuş basışlarının oyuna ulaşması için bu gereklidir.
 3. AÇ düğmesine tıkla (veya F6'ya bas), ardından oyun penceresine tıkla.
 4. Durdurmak için: F6 veya KAPAT düğmesi. Pencereyi kapatmak programı sonlandırır.
 
@@ -405,7 +405,7 @@ Hayran yapımı bir araçtır, Misa Online geliştiricileriyle bağlantısı yok
 
 #### 使用方法
 1. 啟動 Misa Online（建議使用視窗模式或無邊框視窗），讓角色站在水邊。
-2. 執行 `MisaAutoFishing.exe` 並選擇語言。程式會要求系統管理員權限，這樣按鍵才能傳送到遊戲。
+2. 執行 `MisaAutoFishing.exe`。第一次啟動時選擇語言，程式會記住它（可隨時透過右上角的下拉選單切換）。程式會要求系統管理員權限，這樣按鍵才能傳送到遊戲。
 3. 點擊「開啟」（或按 F6），然後點擊遊戲視窗。
 4. 要停止時：按 F6 或點擊「關閉」。關閉視窗即結束程式。
 

@@ -39,6 +39,7 @@ IS_WIN = sys.platform == "win32"
 
 # (sekcja, klucz, domyslna wartosc, stary_polski_klucz, klucz_komentarza)
 SETTINGS = [
+    ("general", "language", "", "jezyk", "c_lang"),
     ("general", "key_scancode", "0x22", "klawisz_scan", "c_scan"),
     ("general", "wait_after_cast", "1.5", "czekaj_po_rzucie", "c_cast"),
     ("general", "max_wait_for_bite", "45", "max_czekanie_na_branie", "c_maxwait"),
@@ -57,6 +58,7 @@ SETTINGS = [
 CFG_TEXT = {
     "en": {
         "head": "MisaAutoFishing - settings. Edit, save and restart the program.",
+        "c_lang": "program language, remembered from your last choice (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nleave it empty to see the language picker again on the next start",
         "c_scan": "scan code of the fishing key (G = 0x22)",
         "c_cast": "seconds to wait after casting before looking for the bar",
         "c_maxwait": "cast again if there is no bite after this many seconds",
@@ -71,6 +73,7 @@ CFG_TEXT = {
     },
     "pl": {
         "head": "MisaAutoFishing - ustawienia. Zmieniasz, zapisujesz, uruchamiasz program ponownie.",
+        "c_lang": "język programu, zapamiętany z ostatniego wyboru (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nzostaw puste, żeby przy następnym starcie znów zobaczyć wybór języka",
         "c_scan": "kod skanu klawisza wędki (G = 0x22)",
         "c_cast": "ile sekund czekać po zarzuceniu, zanim zaczniemy szukać paska",
         "c_maxwait": "po ilu sekundach bez brania zarzucić jeszcze raz",
@@ -85,6 +88,7 @@ CFG_TEXT = {
     },
     "de": {
         "head": "MisaAutoFishing - Einstellungen. Ändern, speichern und das Programm neu starten.",
+        "c_lang": "Sprache des Programms, aus deiner letzten Auswahl gespeichert (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nleer lassen, um beim nächsten Start wieder die Sprachauswahl zu sehen",
         "c_scan": "Scancode der Angeltaste (G = 0x22)",
         "c_cast": "Sekunden Wartezeit nach dem Auswerfen, bevor nach der Leiste gesucht wird",
         "c_maxwait": "nach so vielen Sekunden ohne Biss erneut auswerfen",
@@ -99,6 +103,7 @@ CFG_TEXT = {
     },
     "es": {
         "head": "MisaAutoFishing - ajustes. Edita, guarda y reinicia el programa.",
+        "c_lang": "idioma del programa, guardado de tu última elección (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\ndéjalo vacío para volver a ver el selector de idioma en el próximo inicio",
         "c_scan": "código de escaneo de la tecla de pesca (G = 0x22)",
         "c_cast": "segundos de espera tras lanzar antes de buscar la barra",
         "c_maxwait": "volver a lanzar si no pica tras estos segundos",
@@ -113,6 +118,7 @@ CFG_TEXT = {
     },
     "fr": {
         "head": "MisaAutoFishing - paramètres. Modifie, enregistre et redémarre le programme.",
+        "c_lang": "langue du programme, mémorisée depuis ton dernier choix (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nlaisse vide pour revoir le choix de la langue au prochain démarrage",
         "c_scan": "code de balayage de la touche de pêche (G = 0x22)",
         "c_cast": "secondes d'attente après le lancer avant de chercher la barre",
         "c_maxwait": "relancer s'il n'y a pas de touche après ce nombre de secondes",
@@ -127,6 +133,7 @@ CFG_TEXT = {
     },
     "ko": {
         "head": "MisaAutoFishing - 설정. 수정하고 저장한 뒤 프로그램을 다시 실행하세요.",
+        "c_lang": "프로그램 언어 - 마지막으로 선택한 언어가 저장됩니다 (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\n비워 두면 다음 실행 때 언어 선택 창이 다시 나타납니다",
         "c_scan": "낚시 키의 스캔 코드 (G = 0x22)",
         "c_cast": "낚싯대를 던진 뒤 게이지를 찾기 전까지 기다리는 시간(초)",
         "c_maxwait": "이 시간(초) 동안 입질이 없으면 다시 던집니다",
@@ -141,6 +148,7 @@ CFG_TEXT = {
     },
     "pt": {
         "head": "MisaAutoFishing - configurações. Edite, salve e reinicie o programa.",
+        "c_lang": "idioma do programa, salvo a partir da sua última escolha (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\ndeixe vazio para ver a escolha de idioma de novo na próxima inicialização",
         "c_scan": "código de varredura da tecla de pesca (G = 0x22)",
         "c_cast": "segundos de espera após lançar antes de procurar a barra",
         "c_maxwait": "lançar de novo se não houver fisgada após estes segundos",
@@ -155,6 +163,7 @@ CFG_TEXT = {
     },
     "ro": {
         "head": "MisaAutoFishing - setări. Modifici, salvezi și repornești programul.",
+        "c_lang": "limba programului, salvată din ultima ta alegere (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nlasă gol ca să vezi din nou alegerea limbii la următoarea pornire",
         "c_scan": "codul de scanare al tastei de pescuit (G = 0x22)",
         "c_cast": "secunde de așteptare după aruncare înainte de a căuta bara",
         "c_maxwait": "aruncă din nou dacă peștele nu mușcă după atâtea secunde",
@@ -169,6 +178,7 @@ CFG_TEXT = {
     },
     "ru": {
         "head": "MisaAutoFishing - настройки. Измените, сохраните и перезапустите программу.",
+        "c_lang": "язык программы, сохраняется из последнего выбора (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nоставьте пустым, чтобы при следующем запуске снова увидеть выбор языка",
         "c_scan": "скан-код клавиши рыбалки (G = 0x22)",
         "c_cast": "сколько секунд ждать после заброса, прежде чем искать шкалу",
         "c_maxwait": "забросить снова, если нет поклёвки столько секунд",
@@ -183,6 +193,7 @@ CFG_TEXT = {
     },
     "tr": {
         "head": "MisaAutoFishing - ayarlar. Düzenle, kaydet ve programı yeniden başlat.",
+        "c_lang": "program dili, son seçiminden kaydedilir (de, en, es, fr, ko, pl, pt, ro, ru, tr, zh)\nbir sonraki açılışta dil seçimini yeniden görmek için boş bırak",
         "c_scan": "olta tuşunun tarama kodu (G = 0x22)",
         "c_cast": "oltayı attıktan sonra çubuğu aramadan önce beklenecek saniye",
         "c_maxwait": "bu kadar saniye vurgun olmazsa oltayı yeniden at",
@@ -197,6 +208,7 @@ CFG_TEXT = {
     },
     "zh": {
         "head": "MisaAutoFishing - 設定。修改並儲存後，請重新啟動程式。",
+        "c_lang": "程式語言，會記住你上次的選擇（de, en, es, fr, ko, pl, pt, ro, ru, tr, zh）\n留空則下次啟動時會再次顯示語言選擇",
         "c_scan": "釣魚按鍵的掃描碼（G = 0x22）",
         "c_cast": "拋竿後開始尋找量條前的等待秒數",
         "c_maxwait": "超過此秒數仍未上鉤時重新拋竿",
@@ -266,6 +278,7 @@ def write_cfg(lang):
     """Zapisuje config.ini z komentarzami w danym jezyku, zachowujac wartosci gracza."""
     path = cfg_path()
     vals = read_cfg_values(path)
+    vals["language"] = lang  # zapamiętaj wybrany język
     text = render_cfg(vals, lang)
     try:
         with open(path, "r", encoding="utf-8-sig") as f:
@@ -1075,7 +1088,8 @@ def main():
     root = tk.Tk()
     root.configure(bg=BG)
     root.resizable(False, False)
-    lang = pick_language(root)
+    saved = read_cfg_values().get("language", "").strip().lower()
+    lang = saved if saved in T else pick_language(root)
     if not lang:
         root.destroy()
         return
